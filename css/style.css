@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body {
+  background-color: aliceblue;
+  text-align: center;
+}
+h1 {
+  font-family: PT Serif;
+  text-decoration: underline;
+  background-color: lightseagreen;
+}
+#i-1 {
+  color: red;
+}
+#i-2{
+  background-color: wheat;
+  text-decoration: underline;
+  font-family: PT Serif;
+}
+p {
+  font-family: Caveat;
+  font-size: 20px;
+}
+#sp {
+  color: green;
+  font-size: 25px;
+  text-decoration: underline;
+}
+a {
+  text-decoration: none;
+  background-color: greenyellow;
+  border: 2px solid;
+  padding: 5px;
+  border-radius: 5px;
+}
